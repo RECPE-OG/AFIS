@@ -1,0 +1,179 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dca3dddd669fd3b409232f5918a9e0f1, type: 3}
+  m_Name: TheoryConfig
+  m_EditorClassIdentifier: 
+  TheoryData:
+  - TheoryItem: 1
+    Description: '<size=130%><b>AFIS</b></size>
+
+      <indent=5%><align="justified">The
+      Automated Fingerprint Identification System is a computer system that stores
+      fingerprint databases and searches for possible matches both to known and unknown
+      fingerprints. AFIS has two main purposes as a law enforcement tool: to determine
+      if an individual has been arrested before and to search for matches to latent
+      fingerprints collected from crime scenes. Aside from being a law enforcement
+      tool, AFIS also functions to perform criminal background checks on people applying
+      for jobs.</align></indent>'
+  - TheoryItem: 2
+    Description: "<size=130%><b>Fingerprint</b></size>\r\n<indent=5%><align=\"justified\">A
+      fingerprint is an impression left by the friction ridges of all or any part
+      of a finger. Friction ridges are the raised portion of the epidermis on the
+      palmar skin. Fingerprint analysis is possible because of the fingerprints\u2019
+      uniqueness and permanence, and it is conducted through a comparison between
+      the standard fingerprint and unknown fingerprint by comparing their pattern
+      type and minutiae.</align></indent>"
+  - TheoryItem: 3
+    Description: '<size=130%><b>General Pattern Types</b></size>
+
+      <indent=5%><b>Loop</b></indent>
+
+      <indent=8%>Loops
+      are patterns which the ridges enter one side of the finger, make a U-turn around
+      the core, then exit on the same side of the finger. Loops are divided into
+      two types:</indent>
+
+      <indent=11%><b>1. Radial loop</b>
+
+      <indent=14%>Radial
+      loops are loops that point towards the radius (inner bone of the forearm).
+      They flow toward the thumb.</indent>
+
+      <indent=11%><b>2. Ulnar loop</b>
+
+      <indent=14%>Ulnar
+      loops are loops that point towards the ulna (outer bone of the forearm). They
+      flow toward the pinky finger.</indent>
+
+      <indent=5%><b>Whorl</b></indent>
+
+      <indent=8%>Whorls
+      are circular patterns in which most of the ridges make a complete circuit around
+      a central core. Whorls are divided into four subcategories:</indent>
+
+      <indent=11%><b>1.
+      Plain whorl</b>
+
+      <indent=14%>A concentric pattern that resembles a target.</indent>
+
+      <indent=11%><b>2.
+      Double-loop whorl</b>
+
+      <indent=14%>Two loops that make an S-like pattern.</indent>
+
+      <indent=11%><b>3.
+      Central pocket loop whorl</b>
+
+      <indent=14%>A whorl pattern inside a loop.</indent>
+
+      <indent=11%><b>4.
+      Accidental whorl</b>
+
+      <indent=14%>Irregularly shaped, any combination
+      of two pattern types.</indent>
+
+      <indent=5%><b>Arch</b></indent>
+
+      <indent=8%>Ridges
+      enter one side of the fingerprint, rises at the center, and exit on the other
+      side of the fingerprint. Arches can be:</indent>
+
+      <indent=11%><b>1.
+      Plain arch</b>
+
+      <indent=14%>Ridges rise and fall uniformly throughout
+      the pattern.</indent>
+
+      <indent=11%><b>2. Tented arch</b>
+
+      <indent=14%>A
+      pattern that contains one or more ridges at an angle, perpendicular to the
+      flow of the arch.</indent>'
+  - TheoryItem: 4
+    Description: '<size=130%><b>Minutiae</b></size>
+
+      <indent=5%><b>Dot</b></indent>
+
+      <indent=8%>o
+      An isolated ridge whose length is almost the same as its width.</indent>
+
+      <indent=5%><b>Spur</b></indent>
+
+      <indent=8%>o
+      A bifurcation with one short ridge branching off a longer ridge.</indent>
+
+      <indent=5%><b>Bridge</b></indent>
+
+      <indent=8%>o
+      A short ridge, usually at a right angle, that connects or makes a bridge between
+      two parallel ridges.</indent>
+
+      <indent=5%><b>Short Ridge</b></indent>
+
+      <indent=8%>o
+      A ridge that travels a short distance and is not connected to another ridge.</indent>
+
+      <indent=5%><b>Ridge
+      Ending</b></indent>
+
+      <indent=8%>o The point where a ridge ends abruptly.</indent>
+
+      <indent=5%><b>Ridge
+      Crossing</b></indent>
+
+      <indent=8%>o A ridge crossing occurs when two
+      parallel ridges cross each other at a point.</indent>
+
+      <indent=5%><b>Ridge
+      Enclosure</b></indent>
+
+      <indent=8%>o A single ridge that bifurcates
+      and reunites shortly afterwards as a single ridge.</indent>
+
+      <indent=5%><b>Bifurcation</b></indent>
+
+      <indent=8%>o
+      The point where a single ridge splits into two separate ridges.</indent>
+
+      <indent=5%><b>Double
+      Bifurcation</b></indent>
+
+      <indent=8%>o The point where one branch of
+      a bifurcation further splits into two separate ridges.</indent>
+
+      <indent=5%><b>Opposed
+      Bifurcation</b></indent>
+
+      <indent=8%>o Characterized by two opposing
+      bifurcations at both ends of a ridge.</indent>
+
+      <indent=5%><b>Trifurcation</b></indent>
+
+      <indent=8%>o
+      The point where a single ridge splits into three separate ridges.</indent>
+
+      <indent=5%><b>Core</b></indent>
+
+      <indent=8%>o
+      The center of the pattern where the friction ridges flow around.
+
+      o
+      Important in ridge counting.</indent>
+
+      <indent=5%><b>Delta</b></indent>
+
+      <indent=8%>o
+      The area of the fingerprint where the friction ridges flow in three different
+      directions creating a triangle pattern.
+
+      o Important in determining
+      the pattern type.</indent>'

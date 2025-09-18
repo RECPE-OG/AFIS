@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Project_Specific/Scenes/LoadingScreen.unity
+    guid: 9c316f5cc1f338244a9a8b1e716db92e
+  - enabled: 1
+    path: Assets/_Project_Specific/Scenes/FingerprintIdentification/AfISMainMenu.unity
+    guid: b8ad664dfd716894b883bdbee10b5b54
+  - enabled: 1
+    path: Assets/_Project_Specific/Scenes/FingerprintIdentification/AFISMain.unity
+    guid: 60563c808116b2e4dbdb307faf6101c4
+  - enabled: 1
+    path: Assets/_Project_Specific/Scenes/FingerprintIdentification/AFISTutorial.unity
+    guid: 7f7687681cb713643a796211bded516d
+  - enabled: 1
+    path: Assets/_Project_Specific/Scenes/FingerprintIdentification/AFISTheory.unity
+    guid: 2f325fc7d9c485547b4b1bd490a9fa69
+  - enabled: 1
+    path: Assets/_Project_Specific/Scenes/FingerprintIdentification/AFISPregameTutorial.unity
+    guid: 41e46a7c7a69eed4eacab4d51fa73c20
+  m_configObjects: {}

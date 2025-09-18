@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Icons
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 1e45ffb421c01b34d885c5a2af987f70, type: 3}
+    totalSpriteSurfaceArea: 610304
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 78df5310aba541141a835c781c729fba, type: 3}
+  - {fileID: 21300000, guid: 0fb90930b18829940b5b5d7ce609e758, type: 3}
+  - {fileID: 21300000, guid: 5a993b127aad2c243a0e5d9b2c63da7c, type: 3}
+  - {fileID: 21300000, guid: 8cb6740357f366648abe3c7d58927a53, type: 3}
+  - {fileID: 21300000, guid: 279d306307ed3144fb291be8ac9d87e0, type: 3}
+  - {fileID: 21300000, guid: d7360c64c963ca84d9ee69433ce89780, type: 3}
+  - {fileID: 21300000, guid: e42ca0d564b1ed740a14946e24292c43, type: 3}
+  - {fileID: 21300000, guid: b85ce5e58b5661044beb2007417010c8, type: 3}
+  - {fileID: 21300000, guid: 38315b462ddd0414cb3861c30e881655, type: 3}
+  - {fileID: 21300000, guid: cbd3d628f2db7d040bd1661928576161, type: 3}
+  - {fileID: 21300000, guid: fd72ee68d9453a74eb141422f62bd319, type: 3}
+  - {fileID: 21300000, guid: 4fee4aa856e638a429ddc7633698395c, type: 3}
+  - {fileID: 21300000, guid: ab5a7ad908fbafc4189db7c7f0a53608, type: 3}
+  - {fileID: 21300000, guid: 15971f1ac2a0a4346bac9181accba4d9, type: 3}
+  - {fileID: 21300000, guid: 0cf2f98a280fcc54b9f3ed7573e88a34, type: 3}
+  - {fileID: 21300000, guid: c7a1543d7dd81104aae119a3c77ff96d, type: 3}
+  - {fileID: 21300000, guid: 51917c3da9bd4ee47b47a16868fac2b6, type: 3}
+  - {fileID: 21300000, guid: 191a825d3a1f1c048b1536534f247c0f, type: 3}
+  - {fileID: 21300000, guid: ad0d2b0e3e5937343bdfd3d9d7367244, type: 3}
+  - {fileID: 21300000, guid: 867d5f8f253f11a45a61a30f50c14676, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - Icon_3Dots
+  - Icon_Google
+  - Icon_Apple
+  - Icon_Learn
+  - Icon_Email
+  - Icon_Home
+  - Icon_Edit
+  - Icon_Check
+  - Icon_Arrow
+  - Icon_Facebook
+  - Icon_Circle
+  - Icon_Password_Shown
+  - Icon_Phone
+  - Icon_Quiz
+  - Icon_SignOut
+  - Icon_Leaderboard
+  - Icon_HomeAddress
+  - Icon_Wrong
+  - Icon_Statistics
+  - Icon_Password_Hidden
+  m_RenderDataMap: {}
+  m_Tag: Icons
+  m_IsVariant: 0

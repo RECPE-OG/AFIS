@@ -1,0 +1,161 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &8769530143469560253
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 283475231669568812, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: validationType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 283475231669568812, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: isRequiredField
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540028, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_Name
+      value: InputFieldEmail
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 500
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_Pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540029, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_Pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540030, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_ContentType
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540030, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_KeyboardType
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1266094479202540030, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_CharacterValidation
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1820710523131148362, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_text
+      value: example@gmail.com
+      objectReference: {fileID: 0}
+    - target: {fileID: 4793403890791475388, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5056476200156110810, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_text
+      value: E-mail
+      objectReference: {fileID: 0}
+    - target: {fileID: 5056476200156110810, guid: b1d3c04ec7ebb134abfff669b61e4018,
+        type: 3}
+      propertyPath: m_fontStyle
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b1d3c04ec7ebb134abfff669b61e4018, type: 3}

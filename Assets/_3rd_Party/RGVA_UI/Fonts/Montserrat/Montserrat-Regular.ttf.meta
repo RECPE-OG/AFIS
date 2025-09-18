@@ -1,0 +1,29 @@
+fileFormatVersion: 2
+guid: a91f6684f2b958540ae2bd3b62d96e60
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Montserrat
+  fontNames:
+  - Montserrat
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: c7473e022f04cc74ab73d84aee050326, type: 3}
+  - {fileID: 12800000, guid: a54b93b4074c30140b01510302ef70c8, type: 3}
+  - {fileID: 12800000, guid: 56a2e04641e2d40448d1423140e3b65a, type: 3}
+  - {fileID: 12800000, guid: f224d258798c6024cb10c7f34a456133, type: 3}
+  - {fileID: 12800000, guid: b4a2f6acf956eda42a56308fdfaaa557, type: 3}
+  - {fileID: 12800000, guid: 4836802df52c6fb4e86208d418d35e61, type: 3}
+  - {fileID: 12800000, guid: 20a1ee5d6d44c7c479f7475ab3255540, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

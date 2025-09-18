@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfe5ef547e7104b4682e796eb7562ff3, type: 3}
+  m_Name: TutorialConfig
+  m_EditorClassIdentifier: 
+  MinutiaData:
+  - Minutia: 0
+    Description: DOT - An isolated ridge whose length is almost the same as its width
+  - Minutia: 1
+    Description: SPUR - A bifurcation with one short ridge branching off a longer
+      ridge.
+  - Minutia: 2
+    Description: BRIDGE - A short ridge, usually at a right angle, that connects
+      or makes a bridge between two parallel ridges
+  - Minutia: 3
+    Description: SHORT RIDGE - A ridge that travels a short distance and is not connected
+      to another ridge
+  - Minutia: 4
+    Description: RIDGE ENDING - The point where a ridge ends abruptly
+  - Minutia: 5
+    Description: RIDGE CROSSING - A ridge crossing occurs when two parallel ridges
+      cross each other at a point
+  - Minutia: 6
+    Description: RIDGE ENCLOSURE - A single ridge that bifurcates and reunites shortly
+      afterwards as a single ridge
+  - Minutia: 7
+    Description: BIFURCATION - The point where a single ridge splits into two separate
+      ridges
+  - Minutia: 8
+    Description: DOUBLE BIFURCATION - The point where one branch of a bifurcation
+      further splits into two separate ridges
+  - Minutia: 11
+    Description: OPPOSED BIFURCATION - Characterized by two opposing bifurcations
+      at both ends of a ridge
+  - Minutia: 9
+    Description: TRIFURCATION - The point where a single ridge splits into three
+      separate ridges
